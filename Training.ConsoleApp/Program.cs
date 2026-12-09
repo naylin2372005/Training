@@ -1,2 +1,16 @@
-﻿//Console.WriteLine("Hello, World!");
-Console.ReadLine();
+﻿namespace Training.ConsoleApp
+{
+    internal class Program
+    {
+        public Program()
+        {
+        }
+
+        private static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, World!");
+        }
+    }
+}
+//Console.ReadLine();
+
