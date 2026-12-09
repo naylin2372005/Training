@@ -1,3 +1,7 @@
 <Solution>
+  <Folder Name="/Document/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/Solution Items/" />
   <Project Path="Training.ConsoleApp/Training.ConsoleApp.csproj" />
 </Solution>
